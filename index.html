@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mariam | Beyond the Swipe</title>
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. Sticky Top Bar -->
+  <header class="top-bar">
+    <span class="brand-name">Mariam</span>
+    <button id="soundToggle" class="icon-btn" aria-label="Toggle click sound" title="Toggle water-drop sound">
+      <span id="soundIcon">🔊</span>
+    </button>
+  </header>
+
+  <main class="container">
+    
+    <!-- 2. Hero Vibe Card -->
+    <section class="hero-card">
+      <div class="status-pill">✨ Currently: Rewatching LOTR or chasing sunsets</div>
+      <div class="avatar-frame">
+        <!-- Replace src with your custom 2D illustration (WebP recommended) -->
+        <img src="avatar-placeholder.webp" alt="Illustrated avatar" class="hero-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="avatar-fallback"><img src="front-view.png" alt=""></div>
+      </div>
+      <h1>Skip the small talk - here’s the lore.</h1>
+      <p class="hero-sub">You may think, you matched a beautiful lady... Actually you matched a freak Elven princess 🧝‍♀️</p>
+      <p class="hero-sub">No resume, no LinkedIn pitch. Just good music, fast wheels, water sports, and Middle-earth nerdery.</p>
+    </section>
+
+    <!-- 3. Choose Your Door (2x2 Bento Grid) -->
+    <section class="section">
+      <h2 class="section-title">Tap a Door</h2>
+      <div class="bento-grid">
+        <button class="bento-card" data-door="wheels">
+          <span class="bento-emoji">⛸️</span>
+          <span class="bento-label">Wheels & Ice</span>
+        </button>
+        <button class="bento-card" data-door="water">
+          <span class="bento-emoji">🌊</span>
+          <span class="bento-label">Water & Sun</span>
+        </button>
+        <button class="bento-card" data-door="court">
+          <span class="bento-emoji">🎾</span>
+          <span class="bento-label">Court & Chaos</span>
+        </button>
+        <button class="bento-card" data-door="lore">
+          <span class="bento-emoji">🧝‍♀️</span>
+          <span class="bento-label">Lore & Anime</span>
+        </button>
+        <button class="bento-card" data-door="wheels">
+          <span class="bento-emoji">🌬️</span>
+          <span class="bento-label">Mood swings</span>
+          <span class="bento-label">🍭 sweet Bonus</span>
+        </button>
+        <button class="bento-card" data-door="wheels">
+          <span class="bento-emoji">😉</span>
+          <span class="bento-label">hidden "red flags"</span>
+          <span class="bento-label">✨aditional sparkles✨</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. Soundtrack & Mood -->
+    <section class="section">
+      <h2 class="section-title">On Heavy Rotation</h2>
+      <div class="music-scroll">
+        <div class="music-chip"><span>🎸</span> Muse</div>
+        <div class="music-chip"><span>🦍</span> Gorillaz</div>
+        <div class="music-chip"><span>🪓</span> Amon Amarth</div>
+        <div class="music-chip"><span>📻</span> Radiohead</div>
+        <div class="music-chip"><span>👹</span> Slaughter to prevail</div>
+        <div class="music-chip"><span>💠</span> Stray Kids</div>
+        <div class="music-chip"><span>🎤</span> master of Trashology</div>
+      </div>
+      <p class="micro-prompt">Send me a track that beats these.</p>
+    </section>
+
+    <!-- 5. Quick Vibe Check (Collapsed-by-Default Accordions) -->
+    <section class="section">
+      <h2 class="section-title">Quick Vibe Check</h2>
+      <div class="accordion-group">
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span>Rules of dating me:</span>
+            <span class="chevron">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>No "Come over" texts</p>
+            <p>No ONS attempts</p>
+            <p>No "I am not ready for anything serious" Bro you balding...</p>
+            <p>No "50-50" Unless it's my own decision</p>
+            <p>No "I am not over my ex" Bro... come on</p>
+          </div>
+        </div>
+        
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span>Ideal Sunday</span>
+            <span class="chevron">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>A long walk, escaping the city for a bit, a really good meal, and whatever indoor or outdoor activity fits the mood.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span>Biggest Green Flag</span>
+            <span class="chevron">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Getting a Lord of the Rings reference without needing an explanation - or knowing how to paddleboard.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false">
+            <span>First Round Is On Me If...</span>
+            <span class="chevron">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>You can beat me in chess. (P.S You will... 😶)</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. Conversation Starter CTA -->
+    <section class="cta-section">
+      <button id="copyIcebreakerBtn" class="primary-btn">
+        Copy an Icebreaker for Our Chat
+      </button>
+      <p class="footer-note">Built by Mariam • Zero corporate vibes</p>
+    </section>
+
+  </main>
+
+  <!-- Modal for Door Details -->
+  <div id="doorModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button id="closeModalBtn" class="close-btn" aria-label="Close modal">✕</button>
+      <div id="modalEmoji" class="modal-emoji"></div>
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <p id="modalDesc" class="modal-desc"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Copied! Paste it into our chat ✨</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
