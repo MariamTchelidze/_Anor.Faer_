@@ -43,7 +43,7 @@ const doorContent = {
   water: {
     emoji: '🌊',
     title: 'Water & Sun',
-    desc: 'Riding jet skis at full speed or cruising calmer waters on my Naruto-themed paddleboard. Bonus points if you love the water too.'
+    desc: 'Riding jet skis at full speed or cruising calmer waters on the paddleboard. Bonus points if you love the water too.'
   },
   court: {
     emoji: '🎾',
